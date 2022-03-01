@@ -19,11 +19,54 @@
 ```
 <%@ Register TagPrefix="dnn" TagName="COPYRIGHT" Src="~/Admin/Skins/Copyright.ascx" %>
 ```
+- CssClass (String) - Sets the CSS class used to render this skin object
 
 ### CURRENTDATE
 ```
 <%@ Register TagPrefix="dnn" TagName="CURRENTDATE" Src="~/Admin/Skins/CurrentDate.ascx" %>
 ```
+- CssClass (String) - Sets the CSS class used to render this skin object
+- DateFormat (String) - Sets the date format used to render the date
+
+### DnnCssExclude
+```
+<%@ Register TagPrefix="dnn" TagName="DnnCssExclude" Src="~/Admin/Skins/DnnCssExclude.ascx" %>
+```
+- Name (String) - Name of the framework (DnnDefault, Bootstrap, etc) or library to remove
+
+### DnnCssInclude
+```
+<%@ Register TagPrefix="dnn" TagName="DnnCssInclude" Src="~/Admin/Skins/DnnCssInclude.ascx" %>
+```
+- FilePath (String) - Relative path to file
+- PathNameAlias (String) - PathNameAlias is a reference to a common folder location. Right now we have established two: "SkinPath" (the path to the current skin) and "SharedScripts" (~/Resources/Shared/Scripts/).
+- Priority (Integer) - Priority is an integer based scheme for determining the file load order. The default priority is 100. See the Relative Order section below for more information.
+- ForceProvider (String) - ForceProvider is a string value that specifies what provider to be used. This corresponds to the location in the page where the script will be rendered. See the Providers section below for more information.
+- AddTag (Boolean) `False` - Adds tag in the HTML identifying the loaded resource
+- Name (String) - Name of the framework (DnnDefault, Bootstrap, etc) or library to remove
+- Version (String) - Version of this resource if it is a framework. Note this field is only used when Framework is specified.
+- ForceVersion (Boolean) `False` - Force this version to be used. Meant for skin designers that wish to override choices made by module developers or the framework.
+- ForceBundle (Boolean) - If the resources is an external resource then normally it will be rendered as it's own download unless this is set to true. In that case the system will download the external resource and include it in the local bundle.
+
+### DnnJsExclude
+```
+<%@ Register TagPrefix="dnn" TagName="DnnJsExclude" Src="~/Admin/Skins/DnnJsExclude.ascx" %>
+```
+- Name (String) - Name of the framework (DnnDefault, Bootstrap, etc) or library to remove
+
+### DnnJsInclude
+```
+<%@ Register TagPrefix="dnn" TagName="DnnJsInclude" Src="~/Admin/Skins/DnnJsInclude.ascx" %>
+```
+- FilePath (String) - Relative path to file
+- PathNameAlias (String) - PathNameAlias is a reference to a common folder location. Right now we have established two: "SkinPath" (the path to the current skin) and "SharedScripts" (~/Resources/Shared/Scripts/).
+- Priority (Integer) - Priority is an integer based scheme for determining the file load order. The default priority is 100. See the Relative Order section below for more information.
+- ForceProvider (String) - ForceProvider is a string value that specifies what provider to be used. This corresponds to the location in the page where the script will be rendered. See the Providers section below for more information.
+- AddTag (Boolean) `False` - Adds tag in the HTML identifying the loaded resource
+- Name (String) - Name of the framework (DnnDefault, Bootstrap, etc) or library to remove
+- Version (String) - Version of this resource if it is a framework. Note this field is only used when Framework is specified.
+- ForceVersion (Boolean) `False` - Force this version to be used. Meant for skin designers that wish to override choices made by module developers or the framework.
+- ForceBundle (Boolean) - If the resources is an external resource then normally it will be rendered as it's own download unless this is set to true. In that case the system will download the external resource and include it in the local bundle.
 
 ### DNNLINK
 ```
